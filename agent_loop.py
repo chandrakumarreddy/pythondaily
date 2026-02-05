@@ -1,7 +1,7 @@
 """Simple agent loop"""
 
 import time
-from typing import List, Dict, Callable
+from typing import List, Dict
 
 
 # Tool belt
